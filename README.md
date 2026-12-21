@@ -3,7 +3,7 @@
 Install **GhostKey** on macOS (Apple Silicon & Intel):
 
 ```bash
-brew install --cask gainaoctavian/tap/ghostkey
+brew install --cask apmlabsdev/tap/ghostkey
 ```
 
 - Website: https://ghostkey.apmlabs.dev/

@@ -1,11 +1,11 @@
 cask "ghostkey" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "454a15db686676aa29bd9ded061b4312e062ce758ed6cd10656565b30f7a1f45",
-         intel: "267b9707a5f851ca8563fb5b8198f21ff72ff3042b1a9a25470bb5c92b33102c"
+  version "0.2.1"
+  sha256 arm:   "e86288d10a065972fb3663694fa10ddd1340ce9a5cae9051e9cf1d70e6632cd7",
+         intel: "d9bde7ebc68f4210df7978a53cf774dbe4f577726d999fa2993b72ee28ea43af"
 
-  url "https://github.com/GainaOctavian/GhostKey-app/releases/download/v#{version}/ghostkey-macos-#{arch}.tar.gz"
+  url "https://github.com/apmlabsdev/GhostKey-app/releases/download/v#{version}/ghostkey-macos-#{arch}.tar.gz"
   name "GhostKey"
   desc "100% offline Rust clipboard and screen-share secret shield with IDE companions"
   homepage "https://ghostkey.apmlabs.dev/"
