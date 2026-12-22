@@ -1,9 +1,9 @@
 cask "ghostkey" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.2"
-  sha256 arm:   "24eea0900c6b05f083561d71ead6e55795e27ace2455e263fee769b097d38b31",
-         intel: "8712368813d063c4f8ef84f203f9dc4a2e069cd2bcb7be18b89596000c1b2e86"
+  version "0.2.3"
+  sha256 arm:   "9a742c9d1f9cf611c1dc9b1bae3b4b4dab152312957b172e2f3b219af58b8d99",
+         intel: "63bba72cb342ccf39d14a8f68cd60d9bc4d479cb91ee8a0e007be186150a0b5e"
 
   url "https://github.com/apmlabsdev/GhostKey-app/releases/download/v#{version}/ghostkey-macos-#{arch}.tar.gz"
   name "GhostKey"
